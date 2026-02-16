@@ -1,2 +1,2 @@
 # Distantia
-High Performance Distributed Vector Database and InProc Vector Database Library.  The server suite works as a raft based multi-node vector database serving. The standalone library works as a in-proc vector database work a varity of storage. Both the suites provides API for high performance vector ANN search in scale, CRUD operation on vector
+ High-performance distributed and in-process vector database. The server suite provides a Raft-based multi-node vector database layer. The standalone library offers an in-process vector database with pluggable storage backends. Both expose APIs for high-performance approximate nearest neighbor (ANN) search at scale and full CRUD operations on vector embeddings.
